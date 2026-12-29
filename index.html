@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="robots" content="noindex">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>ICAO 4レター空港検索</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-icao.png">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #0f172a;
+      --accent-sub: #0284c7;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+      z-index: 10;
+    }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 16px; margin: 0; }
+    .meta { font-size: 12px; color: var(--muted); }
+    .search-box {
+      position: relative;
+      display: flex;
+      gap: 8px;
+    }
+    input[type="text"] {
+      width: 100%;
+      font-size: 18px;
+      padding: 12px 40px 12px 14px;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      outline: none;
+      text-transform: uppercase;
+      background: #ffffff;
+    }
+    input[type="text"]:focus { border-color: var(--accent-sub); }
+    .clear-btn {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #cbd5e1;
+      border: none;
+      border-radius: 50%;
+      width: 24px;
+      height: 24px;
+      font-size: 14px;
+      cursor: pointer;
+      display: none;
+    }
+    main {
+      padding: 12px 16px 40px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .count {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .icao-col {
+      min-width: 74px;
+    }
+    .icao {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+    .iata {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-sub);
+      margin-top: 2px;
+    }
+    .info { flex: 1; min-width: 0; }
+    .name {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 2px;
+      overflow-wrap: anywhere;
+    }
+    .sub {
+      font-size: 12px;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+    }
+    .note {
+      font-size: 12px;
+      color: #475569;
+      margin-top: 3px;
+    }
+    .copy-btn {
+      background: #f0f9ff;
+      color: var(--accent-sub);
+      border: 1px solid #bae6fd;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .copy-btn:active { background: #e0f2fe; }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 0;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <h1>ICAO 4レター空港検索</h1>
+      <span class="meta" id="updatedAt">読込中...</span>
+    </div>
+    <div class="search-box">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="RJTT / HND / 羽田 / Tokyo"
+        autocomplete="off"
+        autocorrect="off"
+        autocapitalize="characters"
+        spellcheck="false"
+        autofocus
+      >
+      <button class="clear-btn" id="clearBtn" aria-label="クリア">×</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="count" id="resultCount"></div>
+    <div id="resultList"></div>
+  </main>
+
+  <script>
+    const INITIAL_LIMIT = 100;
+    let airports = [];
+
+    const searchInput = document.getElementById('searchInput');
+    const clearBtn = document.getElementById('clearBtn');
+    const resultList = document.getElementById('resultList');
+    const resultCount = document.getElementById('resultCount');
+    const updatedAt = document.getElementById('updatedAt');
+
+    async function loadAirports() {
+      try {
+        const res = await fetch('./airports.json', { cache: 'no-cache' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const text = await res.text();
+        return JSON.parse(text.replace(/^\uFEFF/, ''));
+      } catch (err) {
+        if ('caches' in window) {
+          const cached = await caches.match('./airports.json');
+          if (cached) {
+            const text = await cached.text();
+            return JSON.parse(text.replace(/^\uFEFF/, ''));
+          }
+        }
+        throw err;
+      }
+    }
+
+    loadAirports()
+      .then(data => {
+        airports = Array.isArray(data.airports) ? data.airports : [];
+        const offlineNote = navigator.onLine ? '' : '（オフライン）';
+        updatedAt.textContent = (data.updated_at ? `更新: ${data.updated_at}` : '') + offlineNote;
+        render('');
+      })
+      .catch(err => {
+        updatedAt.textContent = 'データ読込エラー';
+        resultList.innerHTML = `<div class="empty">airports.json を読み込めませんでした。<br>（詳細: ${escapeHtml(err.message)}）</div>`;
+      });
+
+    function render(rawQuery) {
+      const q = rawQuery.trim().toUpperCase();
+      clearBtn.style.display = q ? 'block' : 'none';
+
+      const scored = [];
+      for (const item of airports) {
+        const icao = (item.icao || '').toUpperCase();
+        const iata = (item.iata || '').toUpperCase();
+        const nameJa = (item.name_ja || '').toUpperCase();
+        const nameEn = (item.name_en || '').toUpperCase();
+        const cityJa = (item.city_ja || '').toUpperCase();
+        const cityEn = (item.city_en || '').toUpperCase();
+        const country = (item.country || '').toUpperCase();
+        const note = (item.note || '').toUpperCase();
+
+        if (!q) {
+          scored.push({ item, score: 1 });
+          continue;
+        }
+        if (icao === q) {
+          scored.push({ item, score: 100 });
+        } else if (icao.startsWith(q)) {
+          scored.push({ item, score: 85 });
+        } else if (iata === q) {
+          scored.push({ item, score: 80 });
+        } else if (iata.startsWith(q)) {
+          scored.push({ item, score: 65 });
+        } else if (
+          icao.includes(q) ||
+          iata.includes(q) ||
+          nameJa.includes(q) ||
+          nameEn.includes(q) ||
+          cityJa.includes(q) ||
+          cityEn.includes(q) ||
+          country.includes(q) ||
+          note.includes(q)
+        ) {
+          scored.push({ item, score: 40 });
+        }
+      }
+
+      scored.sort((a, b) => b.score - a.score || (a.item.icao || '').localeCompare(b.item.icao || ''));
+
+      const isEmptyQuery = !q;
+      const shown = isEmptyQuery ? scored.slice(0, INITIAL_LIMIT) : scored;
+
+      resultCount.textContent = isEmptyQuery
+        ? `${shown.length} / ${scored.length} 件表示`
+        : `${scored.length} 件表示`;
+
+      if (shown.length === 0) {
+        resultList.innerHTML = '<div class="empty">一致する空港が見つかりません</div>';
+        return;
+      }
+
+      resultList.innerHTML = shown.map(({ item }) => {
+        const titleLine = [item.name_ja, item.name_en].filter(Boolean).join(' / ');
+        const locationLine = [item.city_ja || item.city_en, item.country].filter(Boolean).join('・');
+
+        return `
+          <div class="card">
+            <div class="icao-col">
+              <div class="icao">${escapeHtml(item.icao)}</div>
+              ${item.iata ? `<div class="iata">${escapeHtml(item.iata)}</div>` : ''}
+            </div>
+            <div class="info">
+              <div class="name">${escapeHtml(titleLine)}</div>
+              ${locationLine ? `<div class="sub">${escapeHtml(locationLine)}</div>` : ''}
+              ${item.note ? `<div class="note">${escapeHtml(item.note)}</div>` : ''}
+            </div>
+            <button class="copy-btn" onclick="copyText('${escapeJs(item.icao)}', this)">コピー</button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text).then(() => {
+        const original = btn.textContent;
+        btn.textContent = '完了';
+        setTimeout(() => { btn.textContent = original; }, 1000);
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    function escapeJs(str) {
+      return String(str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    }
+
+    searchInput.addEventListener('input', e => render(e.target.value));
+    clearBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      render('');
+      searchInput.focus();
+    });
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

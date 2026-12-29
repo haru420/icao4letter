@@ -1,0 +1,16 @@
+{
+  "name": "ICAO 4レター空港検索",
+  "short_name": "ICAO空港",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon-icao.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

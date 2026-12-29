@@ -1,0 +1,2665 @@
+{
+  "updated_at": "2026-12-29",
+  "airports": [
+    {
+      "icao": "RJAA",
+      "iata": "NRT",
+      "name_ja": "成田国際",
+      "name_en": "NARITA INTL",
+      "city_ja": "千葉県",
+      "city_en": "成田市",
+      "country": "JAPAN",
+      "note": "☆"
+    },
+    {
+      "icao": "RJAF",
+      "iata": "MMJ",
+      "name_ja": "松本",
+      "name_en": "MATSUMOTO",
+      "city_ja": "長野県",
+      "city_en": "松本市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJAH",
+      "iata": "IBR",
+      "name_ja": "百里",
+      "name_en": "HYAKURI (IBARAKI)",
+      "city_ja": "茨城県",
+      "city_en": "小美玉市",
+      "country": "JAPAN",
+      "note": "☆"
+    },
+    {
+      "icao": "RJAM",
+      "iata": "",
+      "name_ja": "南鳥島",
+      "name_en": "MINAMITORISHIMA",
+      "city_ja": "東京都",
+      "city_en": "小笠原村",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJAN",
+      "iata": "",
+      "name_ja": "新島",
+      "name_en": "NIIJIMA",
+      "city_ja": "東京都",
+      "city_en": "新島村",
+      "country": "JAPAN",
+      "note": "☆"
+    },
+    {
+      "icao": "RJAW",
+      "iata": "",
+      "name_ja": "硫黄島",
+      "name_en": "IWOJIMA (IOTO)",
+      "city_ja": "東京都",
+      "city_en": "小笠原村",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJAZ",
+      "iata": "",
+      "name_ja": "神津島",
+      "name_en": "KOZUSHIMA",
+      "city_ja": "東京都",
+      "city_en": "神津島村",
+      "country": "JAPAN",
+      "note": "☆"
+    },
+    {
+      "icao": "RJBB",
+      "iata": "KIX",
+      "name_ja": "関西国際",
+      "name_en": "KANSAI INTL",
+      "city_ja": "大阪府",
+      "city_en": "泉佐野市・田尻町・泉南市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJBD",
+      "iata": "SHM",
+      "name_ja": "南紀白浜",
+      "name_en": "NANKI-SHIRAHAMA",
+      "city_ja": "和歌山県",
+      "city_en": "白浜町",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJBE",
+      "iata": "UKB",
+      "name_ja": "神戸",
+      "name_en": "KOBE",
+      "city_ja": "兵庫県",
+      "city_en": "神戸市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJBG",
+      "iata": "",
+      "name_ja": "神戸管制部",
+      "name_en": "KOBE ACC",
+      "city_ja": "兵庫県",
+      "city_en": "神戸市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJBK",
+      "iata": "",
+      "name_ja": "岡南",
+      "name_en": "KONAN",
+      "city_ja": "岡山県",
+      "city_en": "岡山市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJBT",
+      "iata": "TJH",
+      "name_ja": "但馬",
+      "name_en": "TAJIMA",
+      "city_ja": "兵庫県",
+      "city_en": "豊岡市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJCB",
+      "iata": "OBO",
+      "name_ja": "帯広",
+      "name_en": "OBIHIRO",
+      "city_ja": "北海道",
+      "city_en": "帯広市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJCC",
+      "iata": "CTS",
+      "name_ja": "札幌/新千歳",
+      "name_en": "SAPPORO / NEW CHITOSE",
+      "city_ja": "北海道",
+      "city_en": "千歳市・苫小牧市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJCH",
+      "iata": "HKD",
+      "name_ja": "函館",
+      "name_en": "HAKODATE",
+      "city_ja": "北海道",
+      "city_en": "函館市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJCJ",
+      "iata": "",
+      "name_ja": "千歳",
+      "name_en": "CHITOSE",
+      "city_ja": "北海道",
+      "city_en": "千歳市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJCK",
+      "iata": "KUH",
+      "name_ja": "釧路",
+      "name_en": "KUSHIRO",
+      "city_ja": "北海道",
+      "city_en": "釧路市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJCM",
+      "iata": "MMB",
+      "name_ja": "女満別",
+      "name_en": "MEMANBETSU",
+      "city_ja": "北海道",
+      "city_en": "大空町",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJCN",
+      "iata": "SHB",
+      "name_ja": "中標津",
+      "name_en": "NAKASHIBETSU",
+      "city_ja": "北海道",
+      "city_en": "中標津町",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJCO",
+      "iata": "OKD",
+      "name_ja": "札幌/丘珠",
+      "name_en": "SAPPORO / OKADAMA",
+      "city_ja": "北海道",
+      "city_en": "札幌市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJCR",
+      "iata": "RBJ",
+      "name_ja": "礼文",
+      "name_en": "REBUN",
+      "city_ja": "北海道",
+      "city_en": "礼文町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJCW",
+      "iata": "WKJ",
+      "name_ja": "稚内",
+      "name_en": "WAKKANAI",
+      "city_ja": "北海道",
+      "city_en": "稚内市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJDA",
+      "iata": "AXJ",
+      "name_ja": "天草",
+      "name_en": "AMAKUSA",
+      "city_ja": "熊本県",
+      "city_en": "天草市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJDB",
+      "iata": "IKI",
+      "name_ja": "壱岐",
+      "name_en": "IKI",
+      "city_ja": "長崎県",
+      "city_en": "壱岐市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJDC",
+      "iata": "UBJ",
+      "name_ja": "山口宇部",
+      "name_en": "YAMAGUCHI UBE",
+      "city_ja": "山口県",
+      "city_en": "宇部市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJDG",
+      "iata": "",
+      "name_ja": "福岡管制部",
+      "name_en": "FUKUOKA ACC",
+      "city_ja": "福岡県",
+      "city_en": "福岡市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJDK",
+      "iata": "",
+      "name_ja": "上五島",
+      "name_en": "KAMIGOTO",
+      "city_ja": "長崎県",
+      "city_en": "新上五島町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJDT",
+      "iata": "TSJ",
+      "name_ja": "対馬",
+      "name_en": "TSUSHIMA",
+      "city_ja": "長崎県",
+      "city_en": "対馬市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJDU",
+      "iata": "",
+      "name_ja": "大村",
+      "name_en": "OMURA",
+      "city_ja": "長崎県",
+      "city_en": "大村市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJEB",
+      "iata": "MBE",
+      "name_ja": "紋別",
+      "name_en": "MONBETSU",
+      "city_ja": "北海道",
+      "city_en": "紋別市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJEC",
+      "iata": "AKJ",
+      "name_ja": "旭川Civil",
+      "name_en": "ASAHIKAWA CIVIL",
+      "city_ja": "北海道",
+      "city_en": "東神楽町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJER",
+      "iata": "RIS",
+      "name_ja": "利尻",
+      "name_en": "RISHIRI",
+      "city_ja": "北海道",
+      "city_en": "利尻富士町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJFA",
+      "iata": "",
+      "name_ja": "芦屋",
+      "name_en": "ASHIYA",
+      "city_ja": "福岡県",
+      "city_en": "芦屋町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJFC",
+      "iata": "KUM",
+      "name_ja": "屋久島",
+      "name_en": "YAKUSHIMA",
+      "city_ja": "鹿児島県",
+      "city_en": "屋久島町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJFE",
+      "iata": "FUJ",
+      "name_ja": "福江",
+      "name_en": "FUKUE",
+      "city_ja": "長崎県",
+      "city_en": "五島市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJFF",
+      "iata": "FUK",
+      "name_ja": "福岡",
+      "name_en": "FUKUOKA",
+      "city_ja": "福岡県",
+      "city_en": "福岡市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJFG",
+      "iata": "TNE",
+      "name_ja": "種子島",
+      "name_en": "TANEGASHIMA",
+      "city_ja": "鹿児島県",
+      "city_en": "中種子町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJFH",
+      "iata": "",
+      "name_ja": "奈多ヘリポート",
+      "name_en": "NATA HELIPORT",
+      "city_ja": "福岡県",
+      "city_en": "福岡市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJFK",
+      "iata": "KOJ",
+      "name_ja": "鹿児島",
+      "name_en": "KAGOSHIMA",
+      "city_ja": "鹿児島県",
+      "city_en": "霧島市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJFM",
+      "iata": "KMI",
+      "name_ja": "宮崎",
+      "name_en": "MIYAZAKI",
+      "city_ja": "宮崎県",
+      "city_en": "宮崎市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJFN",
+      "iata": "",
+      "name_ja": "新田原",
+      "name_en": "NYUTABARU",
+      "city_ja": "宮崎県",
+      "city_en": "新富町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJFO",
+      "iata": "OIT",
+      "name_ja": "大分",
+      "name_en": "OITA",
+      "city_ja": "大分県",
+      "city_en": "国東市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJFR",
+      "iata": "KKJ",
+      "name_ja": "北九州",
+      "name_en": "KITAKYUSHU",
+      "city_ja": "福岡県",
+      "city_en": "北九州市・苅田町",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJFS",
+      "iata": "HSG",
+      "name_ja": "佐賀",
+      "name_en": "SAGA",
+      "city_ja": "佐賀県",
+      "city_en": "佐賀市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJFT",
+      "iata": "KMJ",
+      "name_ja": "熊本",
+      "name_en": "KUMAMOTO",
+      "city_ja": "熊本県",
+      "city_en": "益城町",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJFU",
+      "iata": "NGS",
+      "name_ja": "長崎",
+      "name_en": "NAGASAKI",
+      "city_ja": "長崎県",
+      "city_en": "大村市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJFY",
+      "iata": "",
+      "name_ja": "鹿屋",
+      "name_en": "KANOYA",
+      "city_ja": "鹿児島県",
+      "city_en": "鹿屋市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJFZ",
+      "iata": "",
+      "name_ja": "築城",
+      "name_en": "TSUIKI",
+      "city_ja": "福岡県",
+      "city_en": "築上町・行橋市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJGG",
+      "iata": "NGO",
+      "name_ja": "中部国際",
+      "name_en": "CHUBU CENTRAIR INTL",
+      "city_ja": "愛知県",
+      "city_en": "常滑市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJJJ",
+      "iata": "",
+      "name_ja": "ATMC",
+      "name_en": "ATMC (AIR TRAFFIC MANAGEMENT CENTER)",
+      "city_ja": "福岡県",
+      "city_en": "福岡市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJKA",
+      "iata": "ASJ",
+      "name_ja": "奄美",
+      "name_en": "AMAMI",
+      "city_ja": "鹿児島県",
+      "city_en": "奄美市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJKB",
+      "iata": "OKE",
+      "name_ja": "沖永良部",
+      "name_en": "OKINOERABU",
+      "city_ja": "鹿児島県",
+      "city_en": "和泊町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJKI",
+      "iata": "KKX",
+      "name_ja": "喜界",
+      "name_en": "KIKAI",
+      "city_ja": "鹿児島県",
+      "city_en": "喜界町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJKN",
+      "iata": "TKN",
+      "name_ja": "徳之島",
+      "name_en": "TOKUNOSHIMA",
+      "city_ja": "鹿児島県",
+      "city_en": "天城町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJNA",
+      "iata": "NKM",
+      "name_ja": "名古屋",
+      "name_en": "NAGOYA",
+      "city_ja": "愛知県",
+      "city_en": "豊山町",
+      "country": "JAPAN",
+      "note": "〇"
+    },
+    {
+      "icao": "RJNF",
+      "iata": "FKJ",
+      "name_ja": "福井",
+      "name_en": "FUKUI",
+      "city_ja": "福井県",
+      "city_en": "坂井市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJNG",
+      "iata": "",
+      "name_ja": "岐阜",
+      "name_en": "GIFU",
+      "city_ja": "岐阜県",
+      "city_en": "各務原市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJNH",
+      "iata": "",
+      "name_ja": "浜松",
+      "name_en": "HAMAMATSU",
+      "city_ja": "静岡県",
+      "city_en": "浜松市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJNK",
+      "iata": "KMQ",
+      "name_ja": "金沢/小松",
+      "name_en": "KANAZAWA / KOMATSU",
+      "city_ja": "石川県",
+      "city_en": "小松市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJNO",
+      "iata": "OKI",
+      "name_ja": "隠岐",
+      "name_en": "OKI",
+      "city_ja": "島根県",
+      "city_en": "隠岐の島町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJNS",
+      "iata": "FSZ",
+      "name_ja": "静岡",
+      "name_en": "SHIZUOKA",
+      "city_ja": "静岡県",
+      "city_en": "牧之原市・島田市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJNT",
+      "iata": "TOY",
+      "name_ja": "富山",
+      "name_en": "TOYAMA",
+      "city_ja": "富山県",
+      "city_en": "富山市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJNW",
+      "iata": "NTQ",
+      "name_ja": "能登",
+      "name_en": "NOTO",
+      "city_ja": "石川県",
+      "city_en": "輪島市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJNY",
+      "iata": "",
+      "name_ja": "焼津/静浜",
+      "name_en": "YAIZU / SHIZUHAMA",
+      "city_ja": "静岡県",
+      "city_en": "焼津市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJOA",
+      "iata": "HIJ",
+      "name_ja": "広島",
+      "name_en": "HIROSHIMA",
+      "city_ja": "広島県",
+      "city_en": "三原市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOB",
+      "iata": "OKJ",
+      "name_ja": "岡山",
+      "name_en": "OKAYAMA",
+      "city_ja": "岡山県",
+      "city_en": "岡山市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOC",
+      "iata": "IZO",
+      "name_ja": "出雲",
+      "name_en": "IZUMO",
+      "city_ja": "島根県",
+      "city_en": "出雲市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOE",
+      "iata": "",
+      "name_ja": "明野",
+      "name_en": "AKENO",
+      "city_ja": "三重県",
+      "city_en": "伊勢市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJOF",
+      "iata": "",
+      "name_ja": "防府",
+      "name_en": "HOFU",
+      "city_ja": "山口県",
+      "city_en": "防府市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJOH",
+      "iata": "YGJ",
+      "name_ja": "美保",
+      "name_en": "MIHO (YONAGO)",
+      "city_ja": "鳥取県",
+      "city_en": "境港市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOI",
+      "iata": "IWK",
+      "name_ja": "岩国",
+      "name_en": "IWAKUNI",
+      "city_ja": "山口県",
+      "city_en": "岩国市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOK",
+      "iata": "KCZ",
+      "name_ja": "高知",
+      "name_en": "KOCHI",
+      "city_ja": "高知県",
+      "city_en": "南国市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOM",
+      "iata": "MYJ",
+      "name_ja": "松山",
+      "name_en": "MATSUYAMA",
+      "city_ja": "愛媛県",
+      "city_en": "松山市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOO",
+      "iata": "ITM",
+      "name_ja": "大阪国際",
+      "name_en": "OSAKA INTL (ITAMI)",
+      "city_ja": "兵庫県・大阪府",
+      "city_en": "伊丹市・豊中市・池田市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOP",
+      "iata": "",
+      "name_ja": "小松島",
+      "name_en": "KOMATSUSHIMA",
+      "city_ja": "徳島県",
+      "city_en": "小松島市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJOR",
+      "iata": "TTJ",
+      "name_ja": "鳥取",
+      "name_en": "TOTTORI",
+      "city_ja": "鳥取県",
+      "city_en": "鳥取市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOS",
+      "iata": "TKS",
+      "name_ja": "徳島",
+      "name_en": "TOKUSHIMA",
+      "city_ja": "徳島県",
+      "city_en": "松茂町",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOT",
+      "iata": "TAK",
+      "name_ja": "高松",
+      "name_en": "TAKAMATSU",
+      "city_ja": "香川県",
+      "city_en": "高松市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOW",
+      "iata": "IWJ",
+      "name_ja": "石見",
+      "name_en": "IWAMI",
+      "city_ja": "島根県",
+      "city_en": "益田市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJOY",
+      "iata": "",
+      "name_ja": "大阪/八尾",
+      "name_en": "OSAKA / YAO",
+      "city_ja": "大阪府",
+      "city_en": "八尾市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJOZ",
+      "iata": "",
+      "name_ja": "小月",
+      "name_en": "OZUKI",
+      "city_ja": "山口県",
+      "city_en": "下関市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJSA",
+      "iata": "AOJ",
+      "name_ja": "青森",
+      "name_en": "AOMORI",
+      "city_ja": "青森県",
+      "city_en": "青森市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJSC",
+      "iata": "GAJ",
+      "name_ja": "山形",
+      "name_en": "YAMAGATA",
+      "city_ja": "山形県",
+      "city_en": "東根市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJSD",
+      "iata": "SDS",
+      "name_ja": "佐渡",
+      "name_en": "SADO",
+      "city_ja": "新潟県",
+      "city_en": "佐渡市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJSF",
+      "iata": "FKS",
+      "name_ja": "福島",
+      "name_en": "FUKUSHIMA",
+      "city_ja": "福島県",
+      "city_en": "玉川村",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJSH",
+      "iata": "",
+      "name_ja": "八戸",
+      "name_en": "HACHINOHE",
+      "city_ja": "青森県",
+      "city_en": "八戸市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJSI",
+      "iata": "HNA",
+      "name_ja": "花巻",
+      "name_en": "HANAMAKI",
+      "city_ja": "岩手県",
+      "city_en": "花巻市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJSK",
+      "iata": "AXT",
+      "name_ja": "秋田",
+      "name_en": "AKITA",
+      "city_ja": "秋田県",
+      "city_en": "秋田市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJSM",
+      "iata": "MSJ",
+      "name_ja": "三沢",
+      "name_en": "MISAWA",
+      "city_ja": "青森県",
+      "city_en": "三沢市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJSN",
+      "iata": "KIJ",
+      "name_ja": "新潟",
+      "name_en": "NIIGATA",
+      "city_ja": "新潟県",
+      "city_en": "新潟市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJSO",
+      "iata": "",
+      "name_ja": "大湊",
+      "name_en": "OMINATO",
+      "city_ja": "青森県",
+      "city_en": "むつ市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJSR",
+      "iata": "ONJ",
+      "name_ja": "大館能代",
+      "name_en": "ODATE-NOSHIRO",
+      "city_ja": "秋田県",
+      "city_en": "北秋田市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJSS",
+      "iata": "SDJ",
+      "name_ja": "仙台",
+      "name_en": "SENDAI",
+      "city_ja": "宮城県",
+      "city_en": "名取市・岩沼市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJST",
+      "iata": "",
+      "name_ja": "松島",
+      "name_en": "MATSUSHIMA",
+      "city_ja": "宮城県",
+      "city_en": "東松島市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJSY",
+      "iata": "SYO",
+      "name_ja": "庄内",
+      "name_en": "SHONAI",
+      "city_ja": "山形県",
+      "city_en": "酒田市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJTA",
+      "iata": "NJA",
+      "name_ja": "厚木",
+      "name_en": "ATSUGI",
+      "city_ja": "神奈川県",
+      "city_en": "綾瀬市・大和市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJTC",
+      "iata": "",
+      "name_ja": "立川",
+      "name_en": "TACHIKAWA",
+      "city_ja": "東京都",
+      "city_en": "立川市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJTD",
+      "iata": "",
+      "name_ja": "東京 city",
+      "name_en": "TOKYO CITY",
+      "city_ja": "東京都",
+      "city_en": "千代田区",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJTE",
+      "iata": "",
+      "name_ja": "館山",
+      "name_en": "TATEYAMA",
+      "city_ja": "千葉県",
+      "city_en": "館山市",
+      "country": "JAPAN",
+      "note": "☆"
+    },
+    {
+      "icao": "RJTF",
+      "iata": "",
+      "name_ja": "調布",
+      "name_en": "CHOFU",
+      "city_ja": "東京都",
+      "city_en": "調布市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJTG",
+      "iata": "",
+      "name_ja": "東京管制部",
+      "name_en": "TOKYO ACC",
+      "city_ja": "埼玉県",
+      "city_en": "所沢市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJTH",
+      "iata": "HAC",
+      "name_ja": "八丈島",
+      "name_en": "HACHIJOJIMA",
+      "city_ja": "東京都",
+      "city_en": "八丈町",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RJTI",
+      "iata": "",
+      "name_ja": "東京ヘリポート",
+      "name_en": "TOKYO HELIPORT",
+      "city_ja": "東京都",
+      "city_en": "江東区",
+      "country": "JAPAN",
+      "note": "☆"
+    },
+    {
+      "icao": "RJTJ",
+      "iata": "",
+      "name_ja": "入間",
+      "name_en": "IRUMA",
+      "city_ja": "埼玉県",
+      "city_en": "狭山市・入間市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJTK",
+      "iata": "",
+      "name_ja": "木更津",
+      "name_en": "KISARAZU",
+      "city_ja": "千葉県",
+      "city_en": "木更津市",
+      "country": "JAPAN",
+      "note": "☆"
+    },
+    {
+      "icao": "RJTL",
+      "iata": "",
+      "name_ja": "下総",
+      "name_en": "SHIMOFUSA",
+      "city_ja": "千葉県",
+      "city_en": "柏市・鎌ケ谷市",
+      "country": "JAPAN",
+      "note": "☆"
+    },
+    {
+      "icao": "RJTO",
+      "iata": "OIM",
+      "name_ja": "大島",
+      "name_en": "OSHIMA",
+      "city_ja": "東京都",
+      "city_en": "大島町",
+      "country": "JAPAN",
+      "note": "☆"
+    },
+    {
+      "icao": "RJTQ",
+      "iata": "MYE",
+      "name_ja": "三宅島",
+      "name_en": "MIYAKEJIMA",
+      "city_ja": "東京都",
+      "city_en": "三宅村",
+      "country": "JAPAN",
+      "note": "☆"
+    },
+    {
+      "icao": "RJTR",
+      "iata": "",
+      "name_ja": "座間/キャスナー",
+      "name_en": "ZAMA / KASTNER",
+      "city_ja": "神奈川県",
+      "city_en": "座間市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJTT",
+      "iata": "HND",
+      "name_ja": "東京国際",
+      "name_en": "TOKYO INTL (HANEDA)",
+      "city_ja": "東京都",
+      "city_en": "大田区",
+      "country": "JAPAN",
+      "note": "☆"
+    },
+    {
+      "icao": "RJTU",
+      "iata": "",
+      "name_ja": "宇都宮",
+      "name_en": "UTSUNOMIYA",
+      "city_ja": "栃木県",
+      "city_en": "宇都宮市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RJTY",
+      "iata": "OKO",
+      "name_ja": "横田",
+      "name_en": "YOKOTA",
+      "city_ja": "東京都",
+      "city_en": "福生市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "ROAH",
+      "iata": "OKA",
+      "name_ja": "那覇",
+      "name_en": "NAHA",
+      "city_ja": "沖縄県",
+      "city_en": "那覇市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RODN",
+      "iata": "DNA",
+      "name_ja": "嘉手納",
+      "name_en": "KADENA",
+      "city_ja": "沖縄県",
+      "city_en": "嘉手納町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "ROIG",
+      "iata": "ISG",
+      "name_ja": "石垣",
+      "name_en": "ISHIGAKI",
+      "city_ja": "沖縄県",
+      "city_en": "石垣市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "ROKJ",
+      "iata": "UEO",
+      "name_ja": "久米島",
+      "name_en": "KUMEJIMA",
+      "city_ja": "沖縄県",
+      "city_en": "久米島町",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "ROKR",
+      "iata": "KJP",
+      "name_ja": "慶良間",
+      "name_en": "KERAMA",
+      "city_ja": "沖縄県",
+      "city_en": "座間味村",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "ROMD",
+      "iata": "MMD",
+      "name_ja": "南大東",
+      "name_en": "MINAMIDAITO",
+      "city_ja": "沖縄県",
+      "city_en": "南大東村",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "ROMY",
+      "iata": "MMY",
+      "name_ja": "宮古",
+      "name_en": "MIYAKO",
+      "city_ja": "沖縄県",
+      "city_en": "宮古島市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RORA",
+      "iata": "AGJ",
+      "name_ja": "粟国",
+      "name_en": "AGUNI",
+      "city_ja": "沖縄県",
+      "city_en": "粟国村",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RORE",
+      "iata": "IEJ",
+      "name_ja": "伊江島 Civil",
+      "name_en": "IEJIMA CIVIL",
+      "city_ja": "沖縄県",
+      "city_en": "伊江村",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RORH",
+      "iata": "HTR",
+      "name_ja": "波照間",
+      "name_en": "HATERUMA",
+      "city_ja": "沖縄県",
+      "city_en": "竹富町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RORK",
+      "iata": "KTD",
+      "name_ja": "北大東",
+      "name_en": "KITADAITO",
+      "city_ja": "沖縄県",
+      "city_en": "北大東村",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RORS",
+      "iata": "SHI",
+      "name_ja": "下地島",
+      "name_en": "SHIMOJISHIMA",
+      "city_ja": "沖縄県",
+      "city_en": "宮古島市",
+      "country": "JAPAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RORT",
+      "iata": "TRA",
+      "name_ja": "多良間",
+      "name_en": "TARAMA",
+      "city_ja": "沖縄県",
+      "city_en": "多良間村",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "RORY",
+      "iata": "RNJ",
+      "name_ja": "与論",
+      "name_en": "YORON",
+      "city_ja": "鹿児島県",
+      "city_en": "与論町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "ROTM",
+      "iata": "",
+      "name_ja": "普天間",
+      "name_en": "FUTENMA",
+      "city_ja": "沖縄県",
+      "city_en": "宜野湾市",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "ROYN",
+      "iata": "OGN",
+      "name_ja": "与那国",
+      "name_en": "YONAGUNI",
+      "city_ja": "沖縄県",
+      "city_en": "与那国町",
+      "country": "JAPAN",
+      "note": ""
+    },
+    {
+      "icao": "AYPY",
+      "iata": "POM",
+      "name_ja": "ポートモレスビー（ジャクソン国際）",
+      "name_en": "PORT MORESBY (JACKSONS INTL)",
+      "city_ja": "ポートモレスビー",
+      "city_en": "PORT MORESBY",
+      "country": "PAPUA NEW GUINEA",
+      "note": "〇"
+    },
+    {
+      "icao": "CYUL",
+      "iata": "YUL",
+      "name_ja": "モントリオール・ピエール・エリオット・トルドー国際",
+      "name_en": "MONTREAL - PIERRE ELLIOTT TRUDEAU INTL",
+      "city_ja": "ドルヴァル",
+      "city_en": "DORVAL",
+      "country": "CANADA",
+      "note": "〇"
+    },
+    {
+      "icao": "CYVR",
+      "iata": "YVR",
+      "name_ja": "バンクーバー国際",
+      "name_en": "VANCOUVER INTL",
+      "city_ja": "バンクーバー",
+      "city_en": "VANCOUVER",
+      "country": "CANADA",
+      "note": "◎"
+    },
+    {
+      "icao": "CYYC",
+      "iata": "YYC",
+      "name_ja": "カルガリー国際",
+      "name_en": "CALGARY INTL",
+      "city_ja": "カルガリー",
+      "city_en": "CALGARY",
+      "country": "CANADA",
+      "note": "〇"
+    },
+    {
+      "icao": "CYYZ",
+      "iata": "YYZ",
+      "name_ja": "トロント・ピアソン国際",
+      "name_en": "TORONTO PEARSON INTL",
+      "city_ja": "トロント",
+      "city_en": "TORONTO",
+      "country": "CANADA",
+      "note": "◎"
+    },
+    {
+      "icao": "EBBR",
+      "iata": "EBU",
+      "name_ja": "ブリュッセル国際",
+      "name_en": "BRUSSELS",
+      "city_ja": "ブリュッセル",
+      "city_en": "BRUSSELS",
+      "country": "BELGIUM",
+      "note": "〇"
+    },
+    {
+      "icao": "EDDF",
+      "iata": "FRA",
+      "name_ja": "フランクフルト",
+      "name_en": "FRANKFURT",
+      "city_ja": "フランクフルト",
+      "city_en": "FRANKFURT",
+      "country": "GERMANY",
+      "note": "◎"
+    },
+    {
+      "icao": "EDDM",
+      "iata": "MUC",
+      "name_ja": "ミュンヘン",
+      "name_en": "MUNICH",
+      "city_ja": "ミュンヘン",
+      "city_en": "MUNICH",
+      "country": "GERMANY",
+      "note": "◎"
+    },
+    {
+      "icao": "EDDP",
+      "iata": "LEJ",
+      "name_ja": "ライプツィヒ・ハレ",
+      "name_en": "LEIPZIG/HALLE",
+      "city_ja": "シュコイディッツ",
+      "city_en": "SCHKEUDITZ",
+      "country": "GERMANY",
+      "note": "〇"
+    },
+    {
+      "icao": "EFHK",
+      "iata": "HEL",
+      "name_ja": "ヘルシンキ・ヴァンター",
+      "name_en": "HELSINKI-VANTAA",
+      "city_ja": "ヘルシンキ",
+      "city_en": "HELSINKI",
+      "country": "FINLAND",
+      "note": "◎"
+    },
+    {
+      "icao": "EGKK",
+      "iata": "LGW",
+      "name_ja": "ロンドン・ガトウィック",
+      "name_en": "LONDON - GATWICK",
+      "city_ja": "ロンドン",
+      "city_en": "LONDON",
+      "country": "UNITED KINGDOM",
+      "note": ""
+    },
+    {
+      "icao": "EGLL",
+      "iata": "LHR",
+      "name_ja": "ロンドン・ヒースロー",
+      "name_en": "LONDON - HEATHROW",
+      "city_ja": "ロンドン",
+      "city_en": "LONDON",
+      "country": "UNITED KINGDOM",
+      "note": "◎"
+    },
+    {
+      "icao": "EHAM",
+      "iata": "AMS",
+      "name_ja": "アムステルダム・スキポール",
+      "name_en": "AMSTERDAM SCHIPHOL",
+      "city_ja": "アムステルダム",
+      "city_en": "AMSTERDAM",
+      "country": "NETHERLAND",
+      "note": "〇"
+    },
+    {
+      "icao": "EKCH",
+      "iata": "CPH",
+      "name_ja": "コペンハーゲン・カストラップ",
+      "name_en": "COPENHAGEN KASTRUP",
+      "city_ja": "コペンハーゲン",
+      "city_en": "COPENHAGEN",
+      "country": "DENMARK",
+      "note": "◎"
+    },
+    {
+      "icao": "ELLX",
+      "iata": "LUX",
+      "name_ja": "ルクセンブルク＝フィンデル",
+      "name_en": "LUXEMBOURG FINDEL",
+      "city_ja": "サンドヴァイラー",
+      "city_en": "SNDWEILER",
+      "country": "LUXEMBOURG",
+      "note": "〇"
+    },
+    {
+      "icao": "EPWA",
+      "iata": "WAW",
+      "name_ja": "ワルシャワ・ショパン",
+      "name_en": "WARSAW CHOPIN",
+      "city_ja": "ワルシャワ",
+      "city_en": "WARSAW",
+      "country": "POLAND",
+      "note": "〇"
+    },
+    {
+      "icao": "ESSA",
+      "iata": "ARN",
+      "name_ja": "ストックホルム・アーランダ空港",
+      "name_en": "STOCKHOLM ARLANDA",
+      "city_ja": "ストックホルム",
+      "city_en": "STOCKHOLM",
+      "country": "SWEDEN",
+      "note": "◎"
+    },
+    {
+      "icao": "HAAB",
+      "iata": "ADD",
+      "name_ja": "ボレ国際",
+      "name_en": "ADDIS ABEBA BOLE INTL",
+      "city_ja": "アディスアベバ",
+      "city_en": "ADDIS ABEBA",
+      "country": "ETHIOPIA",
+      "note": "〇"
+    },
+    {
+      "icao": "HECA",
+      "iata": "CAI",
+      "name_ja": "カイロ国際",
+      "name_en": "CAIRO INTL",
+      "city_ja": "カイロ",
+      "city_en": "CAIRO",
+      "country": "EGYPT",
+      "note": "〇"
+    },
+    {
+      "icao": "KATL",
+      "iata": "ATL",
+      "name_ja": "アトランタ（ハーツフィールド・ジャクソン）",
+      "name_en": "ATLANTA (HARTSFIELD-JACKSON)",
+      "city_ja": "アトランタ",
+      "city_en": "ATLANTA",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KBOS",
+      "iata": "BOS",
+      "name_ja": "ジェネラル・エドワード・ローレンス・ローガン国際",
+      "name_en": "GENERAL EDWARD LAWRENCE LOGAN INTL",
+      "city_ja": "ボストン",
+      "city_en": "BOSTON",
+      "country": "UNITED STATES",
+      "note": "〇"
+    },
+    {
+      "icao": "KCVG",
+      "iata": "CVG",
+      "name_ja": "シンシナティ・ノーザンケンタッキー国際",
+      "name_en": "CINCINNATI/NORTHERN KENTUCKY INTL",
+      "city_ja": "ヘブロン",
+      "city_en": "HEBRON",
+      "country": "UNITED STATES",
+      "note": "〇"
+    },
+    {
+      "icao": "KDEN",
+      "iata": "DEN",
+      "name_ja": "デンバー国際",
+      "name_en": "DENVER INTL",
+      "city_ja": "デンバー",
+      "city_en": "DENVER",
+      "country": "UNITED STATES",
+      "note": "〇"
+    },
+    {
+      "icao": "KDFW",
+      "iata": "DFW",
+      "name_ja": "ダラス・フォートワース国際",
+      "name_en": "DALLAS - FORT WORTH INTL",
+      "city_ja": "ダラス",
+      "city_en": "DALLAS",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KDTW",
+      "iata": "DTW",
+      "name_ja": "デトロイト・メトロポリタン",
+      "name_en": "DETROIT METROPOLITAN",
+      "city_ja": "デトロイト",
+      "city_en": "DETROIT",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KEWR",
+      "iata": "EWR",
+      "name_ja": "ニューアーク・リバティー国際",
+      "name_en": "NEWARK LIBERTY INTL",
+      "city_ja": "ニューアーク",
+      "city_en": "NEWARK",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KIAD",
+      "iata": "IAD",
+      "name_ja": "ワシントン・ダレス国際",
+      "name_en": "WASHINGTON - DULLES INTL",
+      "city_ja": "ワシントンD.C.",
+      "city_en": "WASHINGTON",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KIAH",
+      "iata": "IAH",
+      "name_ja": "ヒューストン・ジョージ・ブッシュ・インターコンチネンタル",
+      "name_en": "HOUSTON - GEORGE BUSH INTL",
+      "city_ja": "ヒューストン",
+      "city_en": "HOUSTON",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KJFK",
+      "iata": "JFK",
+      "name_ja": "ニューヨーク・ジョン・F・ケネディ国際",
+      "name_en": "NEW YORK - JOHN F. KENNEDY INTL",
+      "city_ja": "ニューヨーク",
+      "city_en": "NEW YORK",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KLAX",
+      "iata": "LAX",
+      "name_ja": "ロサンゼルス国際",
+      "name_en": "LOS ANGELES INTL",
+      "city_ja": "ロサンゼルス",
+      "city_en": "LOS ANGELES",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KMEM",
+      "iata": "MEM",
+      "name_ja": "メンフィス国際",
+      "name_en": "MEMPHIS INTL",
+      "city_ja": "メンフィス",
+      "city_en": "MEMPHIS",
+      "country": "UNITED STATES",
+      "note": "〇"
+    },
+    {
+      "icao": "KMSP",
+      "iata": "MSP",
+      "name_ja": "ミネアポリス・セントポール国際",
+      "name_en": "MINNEAPOLIS-ST. PAUL INTL",
+      "city_ja": "ミネアポリス",
+      "city_en": "MINNEAPOLIS",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KORD",
+      "iata": "ORD",
+      "name_ja": "シカゴ・オヘア国際",
+      "name_en": "CHICAGO O'HARE INTL",
+      "city_ja": "シカゴ",
+      "city_en": "CHICAGO",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KPDX",
+      "iata": "PDX",
+      "name_ja": "ポートランド国際",
+      "name_en": "PORTLAND INTL",
+      "city_ja": "ポートランド",
+      "city_en": "PORTLAND",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KSAN",
+      "iata": "SAN",
+      "name_ja": "サンディエゴ国際",
+      "name_en": "SAN DIEGO INTL",
+      "city_ja": "サンディエゴ",
+      "city_en": "SAN DIEGO",
+      "country": "UNITED STATES",
+      "note": "〇"
+    },
+    {
+      "icao": "KSDF",
+      "iata": "SDF",
+      "name_ja": "ルイビル・モハメド・アリ国際",
+      "name_en": "LOUISVILLE MUHAMMAD ALI INTL",
+      "city_ja": "ルイビル",
+      "city_en": "LOUISVILLE",
+      "country": "UNITED STATES",
+      "note": "〇"
+    },
+    {
+      "icao": "KSEA",
+      "iata": "SEA",
+      "name_ja": "シアトル・タコマ国際",
+      "name_en": "SEATTLE-TACOMA INTL",
+      "city_ja": "シアトル",
+      "city_en": "SEATTLE",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KSFO",
+      "iata": "SFO",
+      "name_ja": "サンフランシスコ国際",
+      "name_en": "SAN FRANCISCO INTL",
+      "city_ja": "サンフランシスコ",
+      "city_en": "SAN FRANCISCO",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "KSLC",
+      "iata": "SLC",
+      "name_ja": "ソルトレイクシティ国際",
+      "name_en": "SALT LAKE CITY INTL",
+      "city_ja": "ソルトレイクシティ",
+      "city_en": "SALT LAKE CITY",
+      "country": "UNITED STATES",
+      "note": ""
+    },
+    {
+      "icao": "LEMD",
+      "iata": "MAD",
+      "name_ja": "マドリード・バラハス",
+      "name_en": "MADRID-BARAJAS",
+      "city_ja": "マドリード",
+      "city_en": "MADRID",
+      "country": "SPAIN",
+      "note": "〇"
+    },
+    {
+      "icao": "LFPG",
+      "iata": "CDG",
+      "name_ja": "パリ・シャルル・ド・ゴール",
+      "name_en": "PARIS - CHARLES DE GAULLE",
+      "city_ja": "パリ",
+      "city_en": "PARIS",
+      "country": "FRANCE",
+      "note": "◎"
+    },
+    {
+      "icao": "LIMC",
+      "iata": "MXP",
+      "name_ja": "ミラノ・マルペンサ",
+      "name_en": "MILAN MALPENSA",
+      "city_ja": "ミラノ",
+      "city_en": "MILAN",
+      "country": "ITALY",
+      "note": "◎"
+    },
+    {
+      "icao": "LIRF",
+      "iata": "FCO",
+      "name_ja": "ローマ・フィウミチーノ",
+      "name_en": "ROME FIUMICINO",
+      "city_ja": "ローマ",
+      "city_en": "ROME",
+      "country": "ITALY",
+      "note": "◎"
+    },
+    {
+      "icao": "LLBG",
+      "iata": "TLV",
+      "name_ja": "ベン・グリオン国際",
+      "name_en": "BEN GURION",
+      "city_ja": "ロッド",
+      "city_en": "LOD",
+      "country": "ISRAEL",
+      "note": "〇"
+    },
+    {
+      "icao": "LOWW",
+      "iata": "VIE",
+      "name_ja": "ウィーン国際",
+      "name_en": "VIENNA INTL",
+      "city_ja": "ウィーン",
+      "city_en": "VIENNA",
+      "country": "AUSTRIA",
+      "note": "◎"
+    },
+    {
+      "icao": "LSZH",
+      "iata": "ZRH",
+      "name_ja": "チューリッヒ",
+      "name_en": "ZURICH",
+      "city_ja": "チューリッヒ",
+      "city_en": "ZURICH",
+      "country": "SWITZERLAND",
+      "note": "〇"
+    },
+    {
+      "icao": "LTBA",
+      "iata": "ISL",
+      "name_ja": "イスタンブール・アタテュルク",
+      "name_en": "ISTANBUL ATATURK",
+      "city_ja": "イスタンブール",
+      "city_en": "ISTANBUL",
+      "country": "TURKEY",
+      "note": "◎"
+    },
+    {
+      "icao": "MMMX",
+      "iata": "MEX",
+      "name_ja": "メキシコ・シティ国際（ベニート・フアレス）",
+      "name_en": "MEXICO CITY INTL (BENITO JUAREZ)",
+      "city_ja": "メキシコシティ",
+      "city_en": "MEXICO CITY",
+      "country": "MEXICO",
+      "note": "〇"
+    },
+    {
+      "icao": "NFFN",
+      "iata": "NAN",
+      "name_ja": "ナンディ国際",
+      "name_en": "NADI INTL",
+      "city_ja": "ナンディ",
+      "city_en": "NADI",
+      "country": "FIJI",
+      "note": "〇"
+    },
+    {
+      "icao": "NTAA",
+      "iata": "PPT",
+      "name_ja": "パペーテ（ファアア国際）",
+      "name_en": "PAPEETE (FAAA INTL)",
+      "city_ja": "パペーテ",
+      "city_en": "PAPEETE",
+      "country": "TAHITI",
+      "note": "〇"
+    },
+    {
+      "icao": "NWWW",
+      "iata": "NOU",
+      "name_ja": "ヌメア（ラ・トントゥータ国際）",
+      "name_en": "NOUMEA (LA TONTOUTA INTL)",
+      "city_ja": "ヌメア",
+      "city_en": "NOUMEA",
+      "country": "NEW CALEDONIA",
+      "note": ""
+    },
+    {
+      "icao": "NZAA",
+      "iata": "AKL",
+      "name_ja": "オークランド国際",
+      "name_en": "AUCKLAND INTL",
+      "city_ja": "オークランド",
+      "city_en": "AUCKLAND",
+      "country": "NEW ZEALAND",
+      "note": "〇"
+    },
+    {
+      "icao": "NZCH",
+      "iata": "CHC",
+      "name_ja": "クライストチャーチ国際",
+      "name_en": "CHRISTCHURCH INTL",
+      "city_ja": "クライストチャーチ",
+      "city_en": "CHRISTCHURCH",
+      "country": "NEW ZEALAND",
+      "note": ""
+    },
+    {
+      "icao": "OMAA",
+      "iata": "AUH",
+      "name_ja": "ザイード国際",
+      "name_en": "ZAYED INTL",
+      "city_ja": "アブダビ",
+      "city_en": "ABU DHABI",
+      "country": "UAE",
+      "note": "〇"
+    },
+    {
+      "icao": "OMDB",
+      "iata": "DXB",
+      "name_ja": "ドバイ国際",
+      "name_en": "DUBAI INTL",
+      "city_ja": "ドバイ",
+      "city_en": "DUBAI",
+      "country": "UAE",
+      "note": "◎"
+    },
+    {
+      "icao": "OMDW",
+      "iata": "DWC",
+      "name_ja": "アール・マクトゥーム国際",
+      "name_en": "AL MAKTOUM",
+      "city_ja": "ジュベル・アリ",
+      "city_en": "JABEL ALI",
+      "country": "UAE",
+      "note": "〇"
+    },
+    {
+      "icao": "OPKC",
+      "iata": "KHI",
+      "name_ja": "カラチ（ジンナー国際）",
+      "name_en": "KARACHI (JINNAH INTL)",
+      "city_ja": "カラチ",
+      "city_en": "KARACHI",
+      "country": "PAKISTAN",
+      "note": ""
+    },
+    {
+      "icao": "OTHH",
+      "iata": "DOH",
+      "name_ja": "ドーハ・ハマド国際",
+      "name_en": "DOHA - HAMAD INTL",
+      "city_ja": "ドーハ",
+      "city_en": "DOHA",
+      "country": "QATAR",
+      "note": "◎"
+    },
+    {
+      "icao": "PAED",
+      "iata": "EDF",
+      "name_ja": "エルメンドルフ空軍基地",
+      "name_en": "ELMENDORF AFB",
+      "city_ja": "アンカレッジ",
+      "city_en": "ANCHORAGE",
+      "country": "UNITED STATES",
+      "note": ""
+    },
+    {
+      "icao": "PANC",
+      "iata": "ANC",
+      "name_ja": "アンカレッジ（テッド・スティーブンス）",
+      "name_en": "ANCHORAGE (TED STEVENS INTL)",
+      "city_ja": "アンカレッジ",
+      "city_en": "ANCHORAGE",
+      "country": "UNITED STATES",
+      "note": ""
+    },
+    {
+      "icao": "PGSN",
+      "iata": "SPN",
+      "name_ja": "サイパン国際",
+      "name_en": "SAIPAN INTL",
+      "city_ja": "サイパン",
+      "city_en": "SAIPAN",
+      "country": "MARIANAS",
+      "note": "〇"
+    },
+    {
+      "icao": "PGUM",
+      "iata": "GUM",
+      "name_ja": "グアム国際",
+      "name_en": "GUAM INTL",
+      "city_ja": "グアム",
+      "city_en": "GUAM",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "PHKO",
+      "iata": "KOA",
+      "name_ja": "コナ国際",
+      "name_en": "KONA INTL",
+      "city_ja": "コナ",
+      "city_en": "KONA",
+      "country": "UNITED STATES",
+      "note": ""
+    },
+    {
+      "icao": "PHNL",
+      "iata": "HNL",
+      "name_ja": "ホノルル（ダニエル・K・イノウエ国際）",
+      "name_en": "HONOLULU (DANIEL K. INOUYE INTL)",
+      "city_ja": "ホノルル",
+      "city_en": "HONOLULU",
+      "country": "UNITED STATES",
+      "note": "◎"
+    },
+    {
+      "icao": "PTRO",
+      "iata": "ROR",
+      "name_ja": "ロマン・トメトゥチェル国際",
+      "name_en": "ROMAN TMETUCHL INTL",
+      "city_ja": "アイライ",
+      "city_en": "AIRAI",
+      "country": "PALAU",
+      "note": "〇"
+    },
+    {
+      "icao": "RCKH",
+      "iata": "KHH",
+      "name_ja": "高雄国際",
+      "name_en": "KAOHSIUNG INTL",
+      "city_ja": "高雄",
+      "city_en": "KAOHSIUNG",
+      "country": "TAIWAN",
+      "note": "〇"
+    },
+    {
+      "icao": "RCMQ",
+      "iata": "RMQ",
+      "name_ja": "台中国際",
+      "name_en": "TAICHUNG INTL",
+      "city_ja": "台中",
+      "city_en": "TAICHUNG",
+      "country": "TAIWAN",
+      "note": "〇"
+    },
+    {
+      "icao": "RCTP",
+      "iata": "TPE",
+      "name_ja": "台北（桃園国際）",
+      "name_en": "TAIPEI (TAOYUAN INTL)",
+      "city_ja": "台北",
+      "city_en": "TAIPEI",
+      "country": "TAIWAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RCSS",
+      "iata": "TSA",
+      "name_ja": "台北（松山国際）",
+      "name_en": "TAIPEI (SONGSHAN INTL)",
+      "city_ja": "台北",
+      "city_en": "TAIPEI",
+      "country": "TAIWAN",
+      "note": "◎"
+    },
+    {
+      "icao": "RKPC",
+      "iata": "CJU",
+      "name_ja": "済州国際",
+      "name_en": "CHEJU (JEJU INTL)",
+      "city_ja": "済州",
+      "city_en": "JEJU",
+      "country": "REPUBLIC OF KOREA",
+      "note": "〇"
+    },
+    {
+      "icao": "RKPK",
+      "iata": "PUS",
+      "name_ja": "釜山・金海国際",
+      "name_en": "BUSAN - KIMHAE INTL",
+      "city_ja": "釜山",
+      "city_en": "BUSAN",
+      "country": "REPUBLIC OF KOREA",
+      "note": "◎"
+    },
+    {
+      "icao": "RKSI",
+      "iata": "ICN",
+      "name_ja": "ソウル・仁川国際",
+      "name_en": "SEOUL - INCHEON INTL",
+      "city_ja": "ソウル",
+      "city_en": "SEOUL",
+      "country": "REPUBLIC OF KOREA",
+      "note": "◎"
+    },
+    {
+      "icao": "RKSS",
+      "iata": "GMP",
+      "name_ja": "ソウル・金浦国際",
+      "name_en": "SEOUL - GIMPO INTL",
+      "city_ja": "ソウル",
+      "city_en": "SEOUL",
+      "country": "REPUBLIC OF KOREA",
+      "note": "◎"
+    },
+    {
+      "icao": "RKTN",
+      "iata": "TAE",
+      "name_ja": "大邱国際",
+      "name_en": "DAEGU INTL",
+      "city_ja": "大邱",
+      "city_en": "DAEGU",
+      "country": "REPUBLIC OF KOREA",
+      "note": "〇"
+    },
+    {
+      "icao": "RKTU",
+      "iata": "CJJ",
+      "name_ja": "清洲国際",
+      "name_en": "CHEONGJU INTL",
+      "city_ja": "清州",
+      "city_en": "CHEONGJU",
+      "country": "REPUBLIC OF KOREA",
+      "note": "〇"
+    },
+    {
+      "icao": "RPLC",
+      "iata": "CRK",
+      "name_ja": "クラーク国際",
+      "name_en": "CLARK INTL",
+      "city_ja": "マバラカット",
+      "city_en": "MABALACAT",
+      "country": "PHILIPPINES",
+      "note": "〇"
+    },
+    {
+      "icao": "RPLL",
+      "iata": "MNL",
+      "name_ja": "マニラ（ニノイ・アキノ国際）",
+      "name_en": "MANILA (NINOY AQUINO INTL)",
+      "city_ja": "マニラ",
+      "city_en": "MANILA",
+      "country": "PHILIPPINES",
+      "note": "◎"
+    },
+    {
+      "icao": "RPVM",
+      "iata": "CEB",
+      "name_ja": "マクタン・セブ国際",
+      "name_en": "MACTAN-CEBU INTL",
+      "city_ja": "セブ",
+      "city_en": "CEBU",
+      "country": "PHILIPPINES",
+      "note": "〇"
+    },
+    {
+      "icao": "UAAA",
+      "iata": "ALA",
+      "name_ja": "アルマトイ国際",
+      "name_en": "ALMATY INTL",
+      "city_ja": "アルマトイ",
+      "city_en": "ALMATY",
+      "country": "KAZAKHSTAN",
+      "note": "〇"
+    },
+    {
+      "icao": "UBBB",
+      "iata": "GYD",
+      "name_ja": "ヘイダル・アリエフ国際",
+      "name_en": "HEYDAR ALIYEV INTL",
+      "city_ja": "バクー",
+      "city_en": "BAKU",
+      "country": "AZERBAIJAN",
+      "note": "〇"
+    },
+    {
+      "icao": "UHHH",
+      "iata": "KHV",
+      "name_ja": "ハバロフスク・ノーヴイ",
+      "name_en": "KHABAROVSK NOVY",
+      "city_ja": "ハバロフスク",
+      "city_en": "KHABAROVSK",
+      "country": "RUSSIAN FEDERATION",
+      "note": ""
+    },
+    {
+      "icao": "UHSS",
+      "iata": "UUS",
+      "name_ja": "ユジノサハリンスク",
+      "name_en": "YUZHNO SAKHALINSK",
+      "city_ja": "ユジノサハリンスク",
+      "city_en": "YUZHNO SAKHALINSK",
+      "country": "RUSSIAN FEDERATION",
+      "note": ""
+    },
+    {
+      "icao": "UHWW",
+      "iata": "VVO",
+      "name_ja": "ウラジオストク国際",
+      "name_en": "VLADIVOSTOK INTL",
+      "city_ja": "ウラジオストク",
+      "city_en": "VLADIVOSTOK",
+      "country": "RUSSIAN FEDERATION",
+      "note": ""
+    },
+    {
+      "icao": "UTTT",
+      "iata": "TAS",
+      "name_ja": "イスラム・カリモフ・タシケント国際",
+      "name_en": "ISLAM KARIMOV TASHKENT INTL",
+      "city_ja": "タシケント",
+      "city_en": "TASHKENT",
+      "country": "UZBEKISTAN",
+      "note": "〇"
+    },
+    {
+      "icao": "UUEE",
+      "iata": "SVO",
+      "name_ja": "モスクワ・シェレメーチエヴォ",
+      "name_en": "MOSCOW SHEREMETYEVO",
+      "city_ja": "モスクワ",
+      "city_en": "MOSCOW",
+      "country": "RUSSIAN FEDERATION",
+      "note": ""
+    },
+    {
+      "icao": "VABB",
+      "iata": "BOM",
+      "name_ja": "ムンバイ（チャトラパティ・シヴァージー）",
+      "name_en": "MUMBAI INTL",
+      "city_ja": "ムンバイ",
+      "city_en": "MUMBAI",
+      "country": "INDIA",
+      "note": "◎"
+    },
+    {
+      "icao": "VCBI",
+      "iata": "CMB",
+      "name_ja": "コロンボ（バンダラナイケ国際）",
+      "name_en": "COLOMBO (BANDARANAIKE INTL)",
+      "city_ja": "コロンボ",
+      "city_en": "COLOMBO",
+      "country": "SRI LANKA",
+      "note": "〇"
+    },
+    {
+      "icao": "VGHS",
+      "iata": "DAC",
+      "name_ja": "ハズラット・シャージャラル国際",
+      "name_en": "HAZRAT SHAHJALAL INTL",
+      "city_ja": "ダッカ",
+      "city_en": "DHAKA",
+      "country": "BANGLADESH",
+      "note": "〇"
+    },
+    {
+      "icao": "VHHH",
+      "iata": "HKG",
+      "name_ja": "香港国際",
+      "name_en": "HONG KONG INTL",
+      "city_ja": "香港",
+      "city_en": "HONG KONG",
+      "country": "HONG KONG",
+      "note": "◎"
+    },
+    {
+      "icao": "VIDP",
+      "iata": "DEL",
+      "name_ja": "デリー（インディラ・ガンディー国際）",
+      "name_en": "DELHI (INDIRA GANDHI INTL)",
+      "city_ja": "デリー",
+      "city_en": "DELHI",
+      "country": "INDIA",
+      "note": "◎"
+    },
+    {
+      "icao": "VMMC",
+      "iata": "MFM",
+      "name_ja": "マカオ国際",
+      "name_en": "MACAU INTL",
+      "city_ja": "マカオ",
+      "city_en": "MACAU",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "VNKT",
+      "iata": "KTM",
+      "name_ja": "トリブバン国際",
+      "name_en": "TRIBHUVAN INTL",
+      "city_ja": "カトマンズ",
+      "city_en": "KATHMANDU",
+      "country": "NEPAL",
+      "note": "〇"
+    },
+    {
+      "icao": "VOBL",
+      "iata": "BLR",
+      "name_ja": "ケンペゴウダ国際",
+      "name_en": "KEMPEGOWDA INTL",
+      "city_ja": "ベンガルール",
+      "city_en": "BENGALURU",
+      "country": "INDIA",
+      "note": "〇"
+    },
+    {
+      "icao": "VTBD",
+      "iata": "DMK",
+      "name_ja": "バンコク・ドンムアン国際",
+      "name_en": "BANGKOK / DON MUEANG INTL",
+      "city_ja": "バンコク",
+      "city_en": "BANGKOK",
+      "country": "THAILAND",
+      "note": "〇"
+    },
+    {
+      "icao": "VTBS",
+      "iata": "BKK",
+      "name_ja": "バンコク・スワンナプーム国際",
+      "name_en": "BANGKOK / SUVARNABHUMI INTL",
+      "city_ja": "バンコク",
+      "city_en": "BANGKOK",
+      "country": "THAILAND",
+      "note": "◎"
+    },
+    {
+      "icao": "VTSP",
+      "iata": "HKT",
+      "name_ja": "プーケット国際",
+      "name_en": "PHUKET INTL",
+      "city_ja": "プーケット",
+      "city_en": "PHUKET",
+      "country": "THAILAND",
+      "note": ""
+    },
+    {
+      "icao": "VVDN",
+      "iata": "DAD",
+      "name_ja": "ダナン国際",
+      "name_en": "DA NANG INTL",
+      "city_ja": "ダナン",
+      "city_en": "DA NANG",
+      "country": "VIETNAM",
+      "note": "〇"
+    },
+    {
+      "icao": "VVNB",
+      "iata": "HAN",
+      "name_ja": "ハノイ（ノイバイ国際）",
+      "name_en": "HANOI (NOI BAI INTL)",
+      "city_ja": "ハノイ",
+      "city_en": "HANOI",
+      "country": "VIETNAM",
+      "note": "◎"
+    },
+    {
+      "icao": "VVTS",
+      "iata": "SGN",
+      "name_ja": "ホーチミン（タンソンニャット国際）",
+      "name_en": "HO CHI MINH CITY (TAN SON NHAT INTL)",
+      "city_ja": "ホーチミン",
+      "city_en": "HO CHI MINH CITY",
+      "country": "VIETNAM",
+      "note": "◎"
+    },
+    {
+      "icao": "VYYY",
+      "iata": "RGN",
+      "name_ja": "ヤンゴン国際",
+      "name_en": "YANGON INTL",
+      "city_ja": "ヤンゴン",
+      "city_en": "YANGON",
+      "country": "MYANMAR",
+      "note": ""
+    },
+    {
+      "icao": "WADD",
+      "iata": "DPS",
+      "name_ja": "バリ・デンパサール（ングラ・ライ国際）",
+      "name_en": "BALI DENPASAR (NGURAH RAI INTL)",
+      "city_ja": "デンパサール",
+      "city_en": "DENPASAR",
+      "country": "INDONESIA",
+      "note": "◎"
+    },
+    {
+      "icao": "WBKK",
+      "iata": "BKI",
+      "name_ja": "コタキナバル国際",
+      "name_en": "KOTA KINABALU INTL",
+      "city_ja": "コタキナバル",
+      "city_en": "KOTA KINABALU",
+      "country": "MALAYSIA",
+      "note": ""
+    },
+    {
+      "icao": "WBSB",
+      "iata": "BWN",
+      "name_ja": "ブルネイ国際",
+      "name_en": "BURUNEI INTL",
+      "city_ja": "ブルネイ",
+      "city_en": "BURUNEI",
+      "country": "BURUNEI",
+      "note": "〇"
+    },
+    {
+      "icao": "WIII",
+      "iata": "CGK",
+      "name_ja": "ジャカルタ（スカルノ・ハッタ国際）",
+      "name_en": "JAKARTA (SOEKARNO-HATTA INTL)",
+      "city_ja": "ジャカルタ",
+      "city_en": "JAKARTA",
+      "country": "INDONESIA",
+      "note": "◎"
+    },
+    {
+      "icao": "WMKL",
+      "iata": "LGK",
+      "name_ja": "ランカウイ国際",
+      "name_en": "LANGKAWI INTL",
+      "city_ja": "ランカウイ",
+      "city_en": "LANGKAWI",
+      "country": "MALAYSIA",
+      "note": ""
+    },
+    {
+      "icao": "WMKK",
+      "iata": "KUL",
+      "name_ja": "クアラルンプール国際",
+      "name_en": "KUALA LUMPUR INTL",
+      "city_ja": "クアラルンプール",
+      "city_en": "KUALA LUMPUR",
+      "country": "MALAYSIA",
+      "note": "◎"
+    },
+    {
+      "icao": "WSSS",
+      "iata": "SIN",
+      "name_ja": "シンガポール・チャンギ国際",
+      "name_en": "SINGAPORE - CHANGI INTL",
+      "city_ja": "シンガポール",
+      "city_en": "SINGAPORE",
+      "country": "SINGAPORE",
+      "note": "◎"
+    },
+    {
+      "icao": "YBBN",
+      "iata": "BNE",
+      "name_ja": "ブリスベン",
+      "name_en": "BRISBANE",
+      "city_ja": "ブリスベン",
+      "city_en": "BRISBANE",
+      "country": "AUSTRALIA",
+      "note": "〇"
+    },
+    {
+      "icao": "YBCG",
+      "iata": "OOL",
+      "name_ja": "ゴールドコースト",
+      "name_en": "GOLD COAST",
+      "city_ja": "ゴールドコースト",
+      "city_en": "GOLD COAST",
+      "country": "AUSTRALIA",
+      "note": ""
+    },
+    {
+      "icao": "YBCS",
+      "iata": "CNS",
+      "name_ja": "ケアンズ",
+      "name_en": "CAIRNS",
+      "city_ja": "ケアンズ",
+      "city_en": "CAIRNS",
+      "country": "AUSTRALIA",
+      "note": "〇"
+    },
+    {
+      "icao": "YMML",
+      "iata": "MEL",
+      "name_ja": "メルボルン（タラマリン）",
+      "name_en": "MELBOURNE (TULLAMARINE)",
+      "city_ja": "メルボルン",
+      "city_en": "MELBOURNE",
+      "country": "AUSTRALIA",
+      "note": "〇"
+    },
+    {
+      "icao": "YPPH",
+      "iata": "PER",
+      "name_ja": "パース",
+      "name_en": "PERTH",
+      "city_ja": "パース",
+      "city_en": "PERTH",
+      "country": "AUSTRALIA",
+      "note": "〇"
+    },
+    {
+      "icao": "YSSY",
+      "iata": "SYD",
+      "name_ja": "シドニー（キングスフォード・スミス）",
+      "name_en": "SYDNEY (KINGSFORD SMITH)",
+      "city_ja": "シドニー",
+      "city_en": "SYDNEY",
+      "country": "AUSTRALIA",
+      "note": "◎"
+    },
+    {
+      "icao": "ZBAA",
+      "iata": "PEK",
+      "name_ja": "北京首都国際",
+      "name_en": "BEIJING CAPITAL INTL",
+      "city_ja": "北京",
+      "city_en": "BEIJING",
+      "country": "CHINA",
+      "note": "◎"
+    },
+    {
+      "icao": "ZBAD",
+      "iata": "PKX",
+      "name_ja": "北京大興国際",
+      "name_en": "BEIJING DAXING INTL",
+      "city_ja": "北京",
+      "city_en": "BEIJING",
+      "country": "CHINA",
+      "note": "◎"
+    },
+    {
+      "icao": "ZBSJ",
+      "iata": "SJW",
+      "name_ja": "石家荘正定国際",
+      "name_en": "SHIJIAZHUANG ZHENGDING INTL",
+      "city_ja": "石家壮",
+      "city_en": "SHIJIAZHUANG",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZBTJ",
+      "iata": "TSN",
+      "name_ja": "天津浜海国際",
+      "name_en": "TIANJIN BINHAI INTL",
+      "city_ja": "天津",
+      "city_en": "TIANJIN",
+      "country": "CHINA",
+      "note": "◎"
+    },
+    {
+      "icao": "ZGGG",
+      "iata": "CAN",
+      "name_ja": "広州白雲国際",
+      "name_en": "GUANGZHOU BAIYUN INTL",
+      "city_ja": "広州",
+      "city_en": "GUANGZHOU",
+      "country": "CHINA",
+      "note": "◎"
+    },
+    {
+      "icao": "ZGSZ",
+      "iata": "SZX",
+      "name_ja": "深圳宝安国際",
+      "name_en": "SHENZHEN HOAON INTL",
+      "city_ja": "深圳",
+      "city_en": "SHENZHEN",
+      "country": "CHINA",
+      "note": "◎"
+    },
+    {
+      "icao": "ZJHK",
+      "iata": "HAK",
+      "name_ja": "海口美蘭国際",
+      "name_en": "HAIKOU MEILAN INTL",
+      "city_ja": "海口",
+      "city_en": "HAIKOU",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZMCK",
+      "iata": "UBN",
+      "name_ja": "新ウランバートル国際（チンギス・ハーン）",
+      "name_en": "NEW ULAN BATOR INTERNATIONAL",
+      "city_ja": "ウランバートル",
+      "city_en": "ULAANBAATAR",
+      "country": "MONGOLIA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZPPP",
+      "iata": "KMG",
+      "name_ja": "昆明長水国際",
+      "name_en": "KUNMING CHANGSHUI INTL",
+      "city_ja": "昆明",
+      "city_en": "KUNMING",
+      "country": "CHINA",
+      "note": ""
+    },
+    {
+      "icao": "ZSAM",
+      "iata": "XMN",
+      "name_ja": "廈門高崎国際",
+      "name_en": "XIAMEN GAOQI INTL",
+      "city_ja": "廈門",
+      "city_en": "XIAMEN",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZSFZ",
+      "iata": "FOC",
+      "name_ja": "福州長楽国際",
+      "name_en": "FUZHOU CHANGLE INTL",
+      "city_ja": "福州",
+      "city_en": "FUZHOU",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZSHC",
+      "iata": "HGH",
+      "name_ja": "杭州蕭山国際",
+      "name_en": "HANGZHOU XIAOSHAN INTL",
+      "city_ja": "杭州",
+      "city_en": "HANGZHOU",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZSJN",
+      "iata": "TNA",
+      "name_ja": "済南遥墻国際",
+      "name_en": "JINAN YAOQIANG INTL",
+      "city_ja": "済南",
+      "city_en": "JINAN",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZSNB",
+      "iata": "NGB",
+      "name_ja": "寧波櫟社国際",
+      "name_en": "NINGBO LISHE INTL",
+      "city_ja": "寧波",
+      "city_en": "NINGBO",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZSNT",
+      "iata": "NTG",
+      "name_ja": "南通興東国際",
+      "name_en": "NANTONG XINGDONG INTL",
+      "city_ja": "南通",
+      "city_en": "NANTONG",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZSQD",
+      "iata": "TAO",
+      "name_ja": "青島膠東国際",
+      "name_en": "QINGDAO JIAODONG INTL",
+      "city_ja": "青島",
+      "city_en": "QINGDAO",
+      "country": "CHINA",
+      "note": "◎"
+    },
+    {
+      "icao": "ZSSS",
+      "iata": "SHA",
+      "name_ja": "上海虹橋国際",
+      "name_en": "SHANGHAI - HONGQIAO INTL",
+      "city_ja": "上海",
+      "city_en": "SHANGHAI",
+      "country": "CHINA",
+      "note": "◎"
+    },
+    {
+      "icao": "ZSPD",
+      "iata": "PVG",
+      "name_ja": "上海浦東国際",
+      "name_en": "SHANGHAI - PUDONG INTL",
+      "city_ja": "上海",
+      "city_en": "SHANGHAI",
+      "country": "CHINA",
+      "note": "◎"
+    },
+    {
+      "icao": "ZUCK",
+      "iata": "CKG",
+      "name_ja": "重慶江北国際",
+      "name_en": "CHONGQING JIANGBEI INTL",
+      "city_ja": "重慶",
+      "city_en": "CHONGQING",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZUTF",
+      "iata": "TFU",
+      "name_ja": "成都天府国際",
+      "name_en": "CHENGDU TIANFU INTL",
+      "city_ja": "成都",
+      "city_en": "CHENGDU",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZYCC",
+      "iata": "CGQ",
+      "name_ja": "長春龍嘉国際",
+      "name_en": "CHANGCHUN LONGJJA INTL",
+      "city_ja": "長春",
+      "city_en": "CHANGCHUN",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZYHB",
+      "iata": "HRB",
+      "name_ja": "ハルビン太平国際",
+      "name_en": "HARBIN TAIPING INTL",
+      "city_ja": "ハルビン",
+      "city_en": "HARBIN",
+      "country": "CHINA",
+      "note": "〇"
+    },
+    {
+      "icao": "ZYTL",
+      "iata": "DLC",
+      "name_ja": "大連周水子国際",
+      "name_en": "DALIAN ZHOUSHUIZI INTL",
+      "city_ja": "大連",
+      "city_en": "DALIAN",
+      "country": "CHINA",
+      "note": "◎"
+    },
+    {
+      "icao": "ZYTX",
+      "iata": "SHE",
+      "name_ja": "瀋陽桃仙国際",
+      "name_en": "SHENYANG TAOXIAN INTL",
+      "city_ja": "瀋陽",
+      "city_en": "SHENYANG",
+      "country": "CHINA",
+      "note": "〇"
+    }
+  ]
+}
